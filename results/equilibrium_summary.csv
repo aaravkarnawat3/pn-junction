@@ -1,0 +1,23 @@
+quantity,numerical,analytic,rel_error,unit,note
+Vbi,7.143171519880e-01,7.143171519880e-01,7.242776e-14,V,psi(L)-psi(0) vs Vt*ln(NaNd/ni^2)
+psi_junction,2.118133667546e-18,0.000000000000e+00,nan,V,psi(xj) vs exact first integral of Poisson
+Emax_vs_exact,3.201289853147e+04,3.201237981379e+04,1.620366e-05,V/cm,peak field vs exact first integral of Poisson
+W_vs_exact,4.139798393225e-01,4.139731314431e-01,1.620366e-05,um,charge-equivalent W vs eps*Emax_exact/q*(1/Na+1/Nd)
+W_vs_depletion_approx,4.139798393225e-01,4.298210035434e-01,-3.685526e-02,um,charge-equivalent W vs sqrt(2eps*Vbi/q*(1/Na+1/Nd))
+W_vs_corrected,4.139798393225e-01,4.139730991406e-01,1.628169e-05,um,charge-equivalent W vs same formula with Vbi-2Vt
+xp_vs_corrected,2.069899196612e-01,2.069865495703e-01,1.628169e-05,um,p-side width vs W_corr*Nd/(Na+Nd)
+xn_vs_corrected,2.069899196612e-01,2.069865495703e-01,1.628169e-05,um,n-side width vs W_corr*Na/(Na+Nd)
+Emax_vs_depletion_approx,3.201289853147e+04,3.323788954468e+04,-3.685526e-02,V/cm,peak field vs sqrt(2qVbi*Neff/eps)
+Emax_vs_corrected,3.201289853147e+04,3.201237731585e+04,1.628169e-05,V/cm,peak field vs same formula with Vbi-2Vt
+charge_balance_Qn_plus_Qp,-1.525878906250e-04,0.000000000000e+00,nan,cm^-2,should be ~0 (global neutrality)
+E_left_contact,1.051262581825e-13,0.000000000000e+00,nan,V/cm,should be ~0
+E_right_contact,1.051262581825e-13,0.000000000000e+00,nan,V/cm,should be ~0
+max_np_over_ni2_minus_1,4.440892098501e-16,0.000000000000e+00,nan,-,mass-action law in equilibrium
+Vp_over_Vt,1.381551055797e+01,nan,nan,-,p-side band bending/Vt (exact); >>1 needed for Vbi-2Vt formula
+Vn_over_Vt,1.381551055797e+01,nan,nan,-,n-side band bending/Vt (exact); >>1 needed for Vbi-2Vt formula
+Debye_length,4.088454517741e-02,nan,nan,um,LD of heavier side
+h_max,4.081632653061e-03,nan,nan,um,largest mesh spacing
+nodes,9.810000000000e+02,nan,nan,-,
+newton_iterations,1.700000000000e+01,nan,nan,-,
+newton_final_update,1.583196279827e-13,nan,nan,Vt,
+newton_final_residual,3.296152572473e-13,nan,nan,N0,
